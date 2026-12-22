@@ -42,7 +42,7 @@ setup(
     packages=find_packages(exclude=('test',)),
     include_package_data=True,
     install_requires=[
-        'docutils==0.21.2',
+        'docutils==0.23.1',
         'Sphinx==8.1.3',
     ],
     namespace_packages=['sphinxcontrib']
